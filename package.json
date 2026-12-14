@@ -1,0 +1,30 @@
+{
+  "name": "reachmap-figma-plugin",
+  "version": "1.0.0",
+  "description": "Parametric ergonomic reachability heatmaps & tap target audit for Figma",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config vite.config.ui.ts",
+    "build:ui": "vite build --config vite.config.ui.ts",
+    "build:code": "vite build --config vite.config.code.ts",
+    "build": "npm run build:code && npm run build:ui",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.109.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vite-plugin-singlefile": "^2.0.3",
+    "vitest": "^2.1.8"
+  }
+}
